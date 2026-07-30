@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for mah baby marian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="lock-screen">
+    <svg class="lock-heart" viewBox="0 0 24 24" fill="#c9808c"><path d="M12 21s-6.7-4.35-9.3-8.1C1.1 10.7 1 8.4 2.6 6.7 4.2 5 6.8 5 8.3 6.4L12 9.8l3.7-3.4c1.5-1.4 4.1-1.4 5.7.3 1.6 1.7 1.5 4-1.1 6.2C18.7 16.65 12 21 12 21z"/></svg>
+    <h1>Just for my <br>baby marian</h1>
+    <p class="sub">Enter passcode to open it (clue: Birthday).</p>
+    <form id="passcode-form">
+      <input type="text" id="passcode-input" placeholder="&bull; &bull; &bull; &bull;" inputmode="numeric" autocomplete="off">
+      <button type="submit" id="unlock-btn">Open</button>
+    </form>
+    <p id="lock-error">that's not quite it — try again</p>
+  </div>
+
+  <div id="content">
+
+    <section id="hero">
+      <p class="eyebrow">for my baby girl</p>
+      <h1>Thank you for staying,<br>through everything.</h1>
+      <div class="vine"></div>
+      <p class="scroll-hint">scroll ↓</p>
+    </section>
+
+    <section id="slideshow-section">
+      <h2 class="section-title">Our moments</h2>
+      <p class="subtext">a few of my favorites, baby.</p>
+      <div class="slideshow" id="slideshow">
+        <div class="slide active"><img src="photo1.jpg" alt="us"></div>
+        <div class="slide"><img src="photo2.jpg" alt="us"></div>
+        <div class="slide"><img src="photo3.jpg" alt="us"></div>
+        <div class="slide"><img src="photo4.jpg" alt="us"></div>
+        <div class="slide"><img src="photo5.jpg" alt="us"></div>
+        <div class="slide"><img src="photo6.jpg" alt="us"></div>
+        <div class="slide"><img src="photo7.jpg" alt="us"></div>
+        <div class="slide"><img src="photo8.jpg" alt="us"></div>
+        <button class="slide-arrow prev" id="prev-btn">‹</button>
+        <button class="slide-arrow next" id="next-btn">›</button>
+      </div>
+      <div class="slide-dots" id="slide-dots"></div>
+    </section>
+
+    <section id="letter">
+      <h2 class="section-title">A letter for you</h2>
+      <p class="subtext">read this slowly baby, okay?</p>
+      <div class="letter-paper">
+        <p>Hello baby ko, hehe. I made you a new one po, i-send ko ni simo mag july 31, 2026 wow complete gd kay diba pagka 1 malakat ko mapa bukidz kami gusto ko mag bilin simo ni e hehe. Baw OA sakon ba no? 1 day lang naman e akala mo gyera pupuntahan e kay way to abi signal ya nano kag basi di ko ka chat simo bala hw lalaers btw gin himo ko ni sang after sang last ta nga meet atong nagpa UNO-R ta then pag puli mo gin open ko PC e tas natuyo ah bahala nada sala grammar ah di nako mag gamit "." kag "," ha HAHAHA then pagka bwas nag continue hehe and na notice mo wala ko mayu ka reply simo? tas hambal ko ga roblox ko upod ko mga online friends ko, nope. Cuz i'm actually making you one again hehe i love you po and baby please do know that i love you so much kag nakita mo na mga pictures oh? while gina edit ko na gaka touch ko gaay tas ang sa the ruins pangitz pada sakon bala hw pero gin include ko lng kay one of favorite mo mana ang the ruins HAHAHA and baby, you are really the best thing that happened to me and i am blessed that i met you baby and no one can ever replace you baby ko kasi i'm gonna marry you pa eh..... I will love you forever baby, through the bad times and good times... And dayum lainay ta schedule sa college ahays tani may time pata dyapon pero di gd na ma iwasan nga ma busy since college na ta pero tani di dyapon ma dula spark ta baby ha? misk ano pana nga trials ma abot saton dapat indi ta mag give up sa isa kag isa baby ha? and baby if may problems ka or mga chikas kabalo kana kung sin-o storyahan mo, syempre imo baby/bff ezz in short ako and baby, i wll always be here for you no matter what. Alam mo naman na magaling ako sa itaa- jokez HAHAHAH joke ko danay a para wala tulo luha bala hw pero joking aside, hambal bala ni mama halongan moko bala hehe kag syempre halongan taman ka mwaaa. Baby haa... lawrains is always be there for her baby marian kag alam mo naman na one call away ako sayo e and AGAIN, I hope gaka batian mo singgit ko miski message lang ni nga I LOVE LOVE YOU SO MUCH MY BABYYY AND I WILL NEVER STOP LOVING YOU MWAAA 🤍🤍🤍
+      </div>
+    </section>
+
+    <section id="song">
+      <h2 class="section-title">A song for you</h2>
+      <p class="subtext" style="margin-bottom:0;">Diba hambal ko simo amo naman ni next song.</p>
+      <div class="song-card">
+        <button id="play-btn">▶</button>
+        <div class="song-info">
+          <div class="song-title" id="song-title">Song Title — Artist</div>
+          <div class="song-note">tap to play</div>
+        </div>
+      </div>
+      <audio id="bg-audio" src="music/song.mp3"></audio>
+    </section>
+
+    <footer>made with love, just for you baby ko 🤍</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
